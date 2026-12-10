@@ -26,8 +26,8 @@ and plurals are English facts, not ASL ones. What genuinely differs:
 
 **This is the big one.** BSL fingerspelling is two-handed: vowels are made by
 touching the fingertips of the non-dominant hand, and most consonants involve
-both hands. The `describe()` strings from `../asl/alphabet.ts` are wrong for BSL
-and must be rewritten — do not copy them.
+both hands. The `describe()` strings from `../asl/alphabet.ts` are wrong for BSL,
+so BSL needs its own descriptions written for it.
 
 Letter assets go in `public/signs/letters/` and are selected by the manifest, so
 a BSL build needs its own letter images listed there.

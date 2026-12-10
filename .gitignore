@@ -12,14 +12,10 @@ dist-ssr/
 # test output
 coverage/
 
-# secrets — NEVER commit these.
-# The app itself needs no credentials; these rules exist so nothing creeps back in.
+# local environment files
 .env
 .env.*
 !.env.example
-aws-exports.js
-amplifyconfiguration.json
-.secret-*
 
 # editors / OS
 .idea/
