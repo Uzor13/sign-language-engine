@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# build output
+build/
+dist/
+dist-ssr/
+*.local
+
+# test output
+coverage/
+
+# secrets — NEVER commit these.
+# The app itself needs no credentials; these rules exist so nothing creeps back in.
+.env
+.env.*
+!.env.example
+aws-exports.js
+amplifyconfiguration.json
+.secret-*
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
